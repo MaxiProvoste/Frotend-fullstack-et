@@ -9,7 +9,7 @@ import { ProveedorSesion } from './contexto/SesionContexto.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename="/FullStack2">
+    <BrowserRouter >
       <ProveedorSesion>
         <ProveedorCarrito>
           <App />
